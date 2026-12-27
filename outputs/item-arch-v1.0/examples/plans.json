@@ -1,0 +1,19 @@
+{
+  "cycle": "2027H1",
+  "inputSet": "I18",
+  "quant": {
+    "id": "UPD-v3",
+    "op": "UPD",
+    "gradeOrder": ["O","E","S","IN","UN"],
+    "gradeShareBp": [1000,2000,4000,2000,1000],
+    "coefficients": {"job":"1.10","team":"1.05"},
+    "adjustment":"2"
+  },
+  "ai": {
+    "id":"AI01-v2", "op":"WEIGHTED_RATIO", "unit":"ratio",
+    "fields":[["DELIVERY",5000],["QUALITY",3000],["COOP",2000]],
+    "missing":"NO_RESULT", "range":[0,100],
+    "bands":[["UN",0,50],["IN",50,65],["S",65,80],["E",80,90],["O",90,100]]
+  },
+  "testRow":{"points":"80","DELIVERY":"0.90","QUALITY":"0.80","COOP":"0.70"}
+}
